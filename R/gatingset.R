@@ -40,7 +40,7 @@ create_gatingset <- function(path_fcs, path_gs, n_sample = NULL) {
     ),
     trans.obj
   )
-  gs_trans <- transform(gs, trans)
+  gs_trans <- flowCore::transform(gs, trans)
   if (dir.exists(path_gs)) {
     unlink(path_gs, recursive = TRUE)
   }
