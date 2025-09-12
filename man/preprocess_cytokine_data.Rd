@@ -5,7 +5,7 @@
 \title{Preprocess cytokine data}
 \usage{
 preprocess_cytokine_data(
-  path_faust_dir,
+  path_dir_gs,
   path_output,
   gs_nm = "gs_cytof_acs_nk",
   chnls_gate = c("Ho165Di", "Gd158Di", "Nd146Di", "Dy164Di", "Gd156Di", "Nd150Di"),
@@ -44,8 +44,6 @@ preprocess_cytokine_data(
 )
 }
 \arguments{
-\item{path_faust_dir}{character. Path to FAUST project directory.}
-
 \item{label_cytokines}{function. A function that takes
 the cytokine names as input and returns the
 value desired to be plotted along the y-axis
@@ -66,6 +64,8 @@ purrr::map(cyt, function(cyt_ind) {switch(cyt_ind,
 cyt_ind)})}.
 This will change the label for
 \code{"IFNg"} but leave all the others as is.}
+
+\item{path_faust_dir}{character. Path to FAUST project directory.}
 }
 \description{
 Preprocess cytokine data

@@ -31,7 +31,7 @@
 #' @import ggplot2
 #' @import dplyr
 preprocess_cytokine_data <-
-  function(path_faust_dir,
+  function(path_dir_gs,
            path_output,
            gs_nm = "gs_cytof_acs_nk",
            chnls_gate = c(
@@ -83,8 +83,7 @@ preprocess_cytokine_data <-
 
     # data
     dir_gs <- normalizePath(file.path(
-      path_faust_dir, "faustData",
-      "gsData", gs_nm
+      path_dir_gs, gs_nm
     ))
     gs <- flowWorkspace::load_gs(dir_gs)
     if (fast) gs <- gs[1:10]
