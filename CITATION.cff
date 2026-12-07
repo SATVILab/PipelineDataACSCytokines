@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+title: "PipelineDataACSCytokines: Provide functions for getting and analysing cytokine-positive cells from the ACS CyTOF data"
+version: 0.1.3
+license: MIT
+repository-code: https://github.com/SATVILab/PipelineDataACSCytokines
+url: https://github.com/SATVILab/PipelineDataACSCytokines/#readme
+authors:
+  - family-names: Rodo
+    given-names: Miguel J.
+    email: miguel.rodo@uct.ac.za
+    orcid: https://orcid.org/0000-0002-2036-4878
+  - family-names: Rozot
+    given-names: Virginie
+  - family-names: Young
+    given-names: Carly
+  - family-names: Schreuder
+    given-names: Constance
+  - family-names: Kimbung
+    given-names: Stanley
+  - family-names: Bilek
+    given-names: Nicole
+  - family-names: Fisher
+    given-names: Michelle
+  - family-names: Little
+    given-names: Francesca
+  - family-names: Hatherill
+    given-names: Mark
+  - family-names: Scriba
+    given-names: Thomas J.
+    email: thomas.scriba@uct.ac.za

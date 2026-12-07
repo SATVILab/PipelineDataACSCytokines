@@ -4,16 +4,40 @@ Title: Provide functions for getting
     and analysing cytokine-positive cells
     from the ACS CyTOF data
 Version: 0.1.3
-Author: Who wrote it
-Maintainer: The package maintainer <yourself@somewhere.net>
-Description: More about what it does (maybe more than one line)
-    Use four spaces when indenting paragraphs within the Description.
+Authors@R: c(
+  person("Miguel J.", "Rodo", email = "miguel.rodo@uct.ac.za",
+         role = c("aut", "cre"),
+         comment = c(ORCID = "0000-0002-2036-4878")),
+  person("Virginie", "Rozot", role = "ctb"),
+  person("Carly", "Young", role = "ctb"),
+  person("Constance", "Schreuder", role = "ctb"),
+  person("Stanley", "Kimbung", role = "ctb"),
+  person("Nicole", "Bilek", role = "ctb"),
+  person("Michelle", "Fisher", role = "ctb"),
+  person("Francesca", "Little", role = "ctb"),
+  person("Mark", "Hatherill", role = "ctb"),
+  person("Thomas J.", "Scriba", email = "thomas.scriba@uct.ac.za",
+         role = "ctb"),
+  person("University of Cape Town", role = "cph",
+         comment = "South African Tuberculosis Vaccine Initiative (SATVI)")
+  )
+Maintainer: Miguel J. Rodo <miguel.rodo@uct.ac.za>
+Description: Provides shared functions for gating, summarising, and
+    clustering cytokine-positive cells (including COMPASS, HLA-DR, and FlowSOM
+    processing) in the Adolescent Cohort Study (ACS) CyTOF T-cell dataset.
 License: MIT + file LICENSE
+URL: https://github.com/SATVILab/PipelineDataACSCytokines/#readme
+BugReports: https://github.com/SATVILab/PipelineDataACSCytokines/issues
 Encoding: UTF-8
-LazyData: true
 RoxygenNote: 7.2.3
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Imports: 
-    here
+    dplyr,
+    flowCore,
+    ggplot2,
+    here,
+    magrittr,
+    rlang,
+    stringr
