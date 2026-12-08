@@ -1,3 +1,20 @@
+.dimred_threads <- function() {
+  variable <- "SLURM_CPUS_PER_TASK"
+  value <- Sys.getenv(variable)
+  if (!nzchar(value) && Sys.getenv("SLURM_JOB_NUM_NODES", "1") == "1") {
+    variable <- "SLURM_NTASKS"
+    value <- Sys.getenv(variable)
+  }
+  if (!nzchar(value)) {
+    return(1L)
+  }
+  threads <- suppressWarnings(as.integer(value))
+  if (!grepl("^[1-9][0-9]*$", value) || is.na(threads)) {
+    stop(variable, " must be a positive integer; got ", value, call. = FALSE)
+  }
+  threads
+}
+
 #' @title Preprocess cytokine data
 #'
 #' @param path_faust_dir character. Path to FAUST project directory.
@@ -1006,6 +1023,7 @@ preprocess_cytokine_data <-
           # ---------------------
 
           if (tsne_rerun) {
+            threads <- .dimred_threads()
             ex_tbl <- ex_ag_list[[exc]][[gn]]
             for (cn in colnames(ex_tbl)) {
               if (!cn %in% marker_vec_sel) {
@@ -1019,7 +1037,7 @@ preprocess_cytokine_data <-
             time_umap_start <- proc.time()[3]
             set.seed(21)
             umap_mat <- uwot::tumap(ex_mat,
-              n_threads = 12
+              n_threads = threads
             )
             time_umap_total <- proc.time()[3] - time_umap_start
             time_umap_total
@@ -1029,7 +1047,8 @@ preprocess_cytokine_data <-
             tsne_mat <- fftRtsne(ex_mat,
               rand_seed = 210692,
               perplexity = 35,
-              max_iter = 3e3
+              max_iter = 3e3,
+              nthreads = threads
             )
             time_tsne_total <- proc.time()[3] - time_tsne_start
             time_tsne_total
