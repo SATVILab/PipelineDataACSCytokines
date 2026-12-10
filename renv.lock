@@ -2751,7 +2751,7 @@
     },
     "projr": {
       "Package": "projr",
-      "Version": "0.21.1",
+      "Version": "0.23.1",
       "Source": "GitHub",
       "Title": "Facilitate Reproducible and Archived Projects",
       "Authors@R": "c( person(\"Miguel\", \"Rodo\", email = \"miguel.rodo@uct.ac.za\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-2036-4878\")), person(\"Alexander\", \"Peslyak\", role = \"ctb\", comment = \"Bundled MD5 implementation\"), person(\"BLAKE3 team\", role = \"ctb\", comment = \"Bundled BLAKE3 portable C implementation (CC0 1.0)\"), person(\"usethis authors\", role = \"cph\", comment = \"Licence templates in inst/templates\") )",
@@ -2791,7 +2791,7 @@
         "remotes",
         "roxygen2",
         "usethis",
-        "gert",
+        "gert (>= 1.9.3)",
         "gh",
         "codemeta",
         "cffr",
@@ -2809,7 +2809,7 @@
         "withr",
         "BiocManager",
         "pak",
-        "paws.storage",
+        "paws.storage (>= 0.7.0)",
         "waldo",
         "zip (>= 3.0.0)",
         "keyring"
@@ -2824,8 +2824,8 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "SATVILab",
       "RemoteRepo": "projr",
-      "RemoteRef": "e16b2308309f65302eeb8df70ca6b09566c8c9d3",
-      "RemoteSha": "e16b2308309f65302eeb8df70ca6b09566c8c9d3"
+      "RemoteRef": "95f978b47dcbac50654afb4b9598bad57e59f815",
+      "RemoteSha": "95f978b47dcbac50654afb4b9598bad57e59f815"
     },
     "ps": {
       "Package": "ps",
