@@ -7,3 +7,4 @@
 ^\.devcontainer$
 
 ^CITATION\.cff$
+^\.comp/(agent|notes|artefacts)($|/)
