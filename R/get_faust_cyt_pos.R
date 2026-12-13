@@ -139,7 +139,7 @@ get_faust_cyt_pos <- function(dir_faust,
       # get general info, inc. fcs name, for this sample
       # so that you can match it to the FAUST fcs
       # to get the FAUST annotation
-      match_tbl <- DataTidyACSCyTOFFAUST::fcs_to_sampleid_map |>
+      match_tbl <- DataTidyACSCyTOFFAUST::fn_to_sampleid_map |>
         dplyr::filter(
           SubjectID == subject_id,
           VisitType == visit_type
